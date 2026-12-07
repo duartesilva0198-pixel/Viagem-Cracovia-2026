@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cracóvia · 8 a 12 de dezembro</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Public+Sans:wght@400;600&display=swap">
+<style>
+:root{--bg:#f2f5f9;--card:#fff;--ink:#17233a;--mut:#5a6779;--line:#d3dbe6;--red:#a8352c;--gold:#9a7120;--river:#bad4ea;--grn:#cfe2cf;--map:#fbfaf6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1829;--card:#18243b;--ink:#e8edf5;--mut:#9aa8bd;--line:#2c3b57;--red:#e5776d;--gold:#e0b45a;--river:#24486b;--grn:#25432f;--map:#1d2a42;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1829;--card:#18243b;--ink:#e8edf5;--mut:#9aa8bd;--line:#2c3b57;--red:#e5776d;--gold:#e0b45a;--river:#24486b;--grn:#25432f;--map:#1d2a42;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;margin:0;line-height:1.15}
+header{background:#14213a;color:#f3f6fa;padding:28px 18px 18px}
+header h1{font-size:clamp(28px,6vw,46px);font-weight:800}
+header p{margin:6px 0 0;color:#b8c5da;max-width:60ch}
+nav{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);display:flex;gap:4px;overflow-x:auto;padding:8px 12px}
+nav button{flex:none;border:0;background:none;color:var(--mut);font:600 14px "Public Sans",sans-serif;padding:8px 12px;border-radius:8px;cursor:pointer}
+nav button:focus-visible,.stop:focus-visible,a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+nav button[aria-selected="true"]{background:var(--red);color:#fff}
+main{max-width:1100px;margin:0 auto;padding:18px 14px 50px}
+.day{display:grid;gap:18px}
+@media(min-width:860px){.day{grid-template-columns:1.05fr 1fr;align-items:start}.mapbox{position:sticky;top:64px}}
+.dhead{grid-column:1/-1}.dhead h2{font-size:clamp(24px,4.5vw,36px)}.dhead p{color:var(--mut);margin:4px 0 0}
+.mapbox,.card{background:var(--card);border:1px solid var(--line);border-radius:10px}
+.mapbox svg{display:block;width:100%;height:auto;background:var(--map);border-radius:10px 10px 0 0}
+.mapbox .bar{padding:10px 12px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:13px;color:var(--mut)}
+.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:8px 14px;border-radius:8px}
+a{color:var(--red)}
+.stop{display:grid;grid-template-columns:34px 1fr;gap:4px 10px;padding:12px;border-bottom:1px solid var(--line);cursor:pointer;border-left:4px solid transparent}
+.stop:last-child{border-bottom:0}.stop.on{background:rgba(168,53,44,.08);border-left-color:var(--red)}
+.bd{width:28px;height:28px;border-radius:50%;background:var(--red);color:#fff;font:700 13px/28px "Public Sans";text-align:center}
+.bd.n{background:var(--line);color:var(--mut)}
+.tm{font-weight:600;color:var(--gold);font-size:14px}.stop h3{font-size:18px}
+.stop ul{margin:6px 0 0;padding-left:18px;color:var(--mut);font-size:15px}.stop li{margin:2px 0}
+.stop .ln{font-size:13px;margin-top:6px}
+.pt{cursor:pointer}.pt circle{fill:var(--red);stroke:#fff;stroke-width:2}.pt text.n{fill:#fff;font:700 12px "Public Sans",sans-serif;text-anchor:middle;pointer-events:none}
+.pt .lab{display:none;font:700 13px "Public Sans",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--map);stroke-width:4px}
+.pt.on .lab{display:block}.pt.on circle{fill:var(--gold);r:14}
+.sum{display:grid;gap:14px}.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.dc{padding:14px;text-decoration:none;color:var(--ink);display:block}.dc b{font-family:Fraunces,serif;font-size:18px;display:block}.dc span{color:var(--mut);font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line)}th{color:var(--mut);font-weight:600}
+.wrap{overflow-x:auto}.card h2{font-size:22px;padding:14px 14px 0}.pad{padding:14px}
+.stop .ln{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font-size:14px}
+.ck{display:inline-flex;gap:6px;align-items:center;cursor:pointer;color:var(--ink);font-weight:600}.ck input{width:20px;height:20px;accent-color:var(--red);margin:0}
+.stop.done h3{text-decoration:line-through;color:var(--mut)}.stop.done .bd{background:var(--mut)}
+</style>
+</head>
+<body>
+<header><h1>Cracóvia, Polónia</h1><p>Terça 8 a sábado 12 de dezembro de 2026. Chegada às 13h00 e voo de regresso às 16h40.</p></header>
+<nav id="nav" role="tablist" aria-label="Dias da viagem"></nav>
+<main id="main"></main>
+<script>
+// Locais: chave:[nome, latitude, longitude, pesquisa no Google Maps]
+var P={
+rondo:["Rondo Grunwaldzkie",50.0512,19.9255,"Rondo Grunwaldzkie, Kraków"],
+hot:["Alojamento, Mostowa 1",50.0493,19.9448,"Mostowa 1, Kraków"],
+pla:["Parque Planty",50.0575,19.944,"Planty Park, Kraków"],
+fran:["Basílica Franciscana",50.0589,19.9383,"Franciscan Basilica, Plac Wszystkich Świętych, Kraków"],
+rynek:["Rynek Główny",50.0617,19.9373,"Rynek Główny, Kraków"],
+wawel:["Colina de Wawel",50.054,19.9352,"Wawel Royal Castle, Kraków"],
+kan:["Rua Kanonicza",50.0582,19.938,"Kanonicza, Kraków"],
+kac:["Czarna Kaczka",50.0586,19.9391,"Czarna Kaczka, Poselska 22, Kraków"],
+bas:["Basílica de Santa Maria",50.0616,19.9392,"St. Mary's Basilica, Kraków"],
+flo:["Porta de São Floriano",50.0655,19.9416,"St. Florian's Gate, Kraków"],
+mor:["Morskie Oko",50.0638,19.9382,"Morskie Oko, Plac Szczepański 8, Kraków"],
+sze:["Rua Szeroka",50.0517,19.947,"Szeroka, Kraków"],
+jos:["Rua Józefa e Tempel",50.0505,19.9455,"Tempel Synagogue, Kraków"],
+nowy:["Plac Nowy",50.0514,19.9441,"Plac Nowy, Kraków"],
+bern:["Ponte Bernatka",50.0487,19.9485,"Kładka Ojca Bernatka, Kraków"],
+gue:["Praça dos Heróis do Gueto",50.047,19.9528,"Plac Bohaterów Getta, Kraków"],
+sch:["Fábrica de Schindler",50.0476,19.9627,"Lipowa 4, Kraków"],
+van:["Ciastkarnia Vanilla",50.0518,19.9437,"Ciastkarnia Vanilla, Brzozowa 13, Kraków"],
+dor:["Kuchnia u Doroty",50.052,19.9447,"Kuchnia u Doroty, Augustiańska 4, Kraków"],
+pol:["Restauracja Polska",50.0509,19.9447,"Restauracja Polska, Beera Meiselsa 22, Kraków"],
+col:["Collegium Maius",50.0613,19.9345,"Collegium Maius, Jagiellońska 15, Kraków"],
+und:["Rynek Underground",50.0616,19.937,"Rynek Underground, Kraków"],
+krk:["Cracóvia (partida)",50.0647,19.945,"Kraków"],
+zak:["Zakopane",49.2992,19.9496,"Zakopane"]};
+var RIO=[[50.0585,19.9255],[50.0545,19.931],[50.0525,19.937],[50.0505,19.942],[50.0493,19.947],[50.049,19.953],[50.05,19.962],[50.051,19.97]];
+var PLA=[[50.0655,19.9385],[50.065,19.944],[50.059,19.945],[50.0572,19.94],[50.0572,19.935],[50.061,19.9335],[50.0645,19.9345]];
+// Dias: [aba, título, subtítulo, paragens[hora, título, local, detalhes[]], zakopane?]
+var D=[
+["Dia 1","Terça, 8 dez","Chegada e mercado de Natal",[
+["13h00–14h00","Chegada e autocarro 300 até Rondo Grunwaldzkie","rondo",["Do aeroporto, apanhar o autocarro 300 até Rondo Grunwaldzkie."]],
+["14h00–14h30","Ponte pedonal até Kazimierz","bern",["Atravessar a ponte pedonal sobre o rio Vístula até Kazimierz e seguir a pé para o alojamento."]],
+["14h30–15h00","Check-in no alojamento","hot",["Se o quarto ainda não estiver disponível, deixar as malas e seguir."]],
+["15h00–16h00","Pausa em Kazimierz","hot",["Descansar depois da viagem e tomar um café ou chocolate quente ali perto."]],
+
+["16h00–16h30","Starowiślna e parque Planty","pla",["Sair do alojamento pela rua Starowiślna até ao parque Planty (15 a 20 minutos, plano).","O Planty faz a ligação a pé ao Centro Histórico."]],
+["16h30–17h15","Basílica Franciscana","fran",["Fica na Plac Wszystkich Świętych, junto ao Planty. Vitrais e pinturas de Wyspiański.","Mesmo em frente, em Franciszkańska 3, a Janela Papal.","Confirmar o horário de visita no próprio dia."]],
+["17h15–18h30","Rynek ao anoitecer","rynek",["O sol põe-se por volta das 15h30, por isso a praça já está toda iluminada.","Um vinho quente (grzaniec), a Torre da Câmara Municipal, a Hala dos Tecidos e o Hejnał, que toca de hora a hora."]],
+["18h30–21h00","Mercado de Natal da Rynek Główny","rynek",["Mais de 100 bancas de madeira iluminadas, junto à Torre da Câmara Municipal e à Hala dos Tecidos (Sukiennice).","Jantar nas bancas: oscypek (queijo fumado) grelhado com doce de arando, espetadas szaszłyk ou bigos (guisado de couve e carnes)."]],
+["21h30","Regresso a Kazimierz","hot",["Passeio tranquilo de volta ao alojamento."]]]],
+["Dia 2","Quarta, 9 dez","Colina de Wawel e Rota Real",[
+["09h30–12h30","Colina de Wawel: Castelo e Catedral","wawel",["Subir a pé desde Kazimierz pela rua Stradomska (15 minutos).","Pátio renascentista, Apartamentos Reais ou Tesouro da Coroa (bilhete) e entrada na Catedral de Wawel, onde eram coroados os reis polacos."]],
+["12h30–13h15","Rua Kanonicza e mercado de artesanato","kan",["Descer pela fotogénica Rua Kanonicza até à Praça de Santa Maria Madalena.","Mercado de Natal mais pequeno, focado em artesanato polaco autêntico."]],
+["13h30–15h00","Almoço no Centro Histórico","kac",["Sugestão: Czarna Kaczka (Poselska 22). Pato assado tradicional, sopa żurek ou pierogi."]],
+["15h00–16h30","Basílica de Santa Maria e Hala dos Tecidos","bas",["Seguir pela rua Grodzka até à Rynek Główny.","Às 15h00 ou 16h00 em ponto, parar para ouvir o Hejnał Mariacki, o toque de trompete da torre da Basílica.","Interior da Basílica, aberta até às 18h00 (bilhete 5 a 7 €): retábulo gótico de Veit Stoss e abóbada azul estrelada.","Atravessar depois a Sukiennice (gratuito no rés do chão)."]],
+["16h30–18h00","Rua Floriańska, Porta de São Floriano e Barbacã","flo",["Rua comercial toda iluminada com decorações de Natal, até à Porta de São Floriano e à Barbacã, restos das muralhas medievais.","Pausa para aquecer: chocolate quente espesso com szarlotka (tarte de maçã) ou sernik (cheesecake polaco)."]],
+["18h30–20h00","Presépios de Cracóvia e mercado de Natal","rynek",["Regressar à Rynek Główny para ver os presépios artesanais Szopki, património da UNESCO."]],
+["20h30","Jantar com ambiente de montanha","mor",["Sugestão: Morskie Oko (Plac Szczepański 8), a 3 minutos da praça. Cabana de madeira dos Montes Tatra, ideal antes de ir a Zakopane."]]]],
+["Dia 3","Quinta, 10 dez","Bairro Judeu e Fábrica de Schindler",[
+["09h30–12h30","Rua Szeroka, coração do bairro judeu","sze",["Sinagoga Velha (ver o exterior) e Sinagoga Remuh com cemitério (bilhete 2,25 a 3,30 €)."]],
+["Manhã","Rua Józefa e Sinagoga Tempel","jos",["Rua cheia de galerias de arte, lojas vintage e pátios, como o usado no filme A Lista de Schindler.","Sinagoga Tempel (bilhete 2,5 a 3,5 €)."]],
+["Fim da manhã","Plac Nowy","nowy",["Praça central do bairro. Ver espaços como Alchemia e Singer."]],
+["12h30–13h30","Almoço informal na Plac Nowy","nowy",["Zapiekanka: meia baguete tostada com cogumelos, queijo e molhos à escolha, nos quiosques redondos da praça."]],
+["13h30–14h30","Ponte Kładka Ojca Bernatka","bern",["Caminhar até à margem do Vístula (rua Mostowa) e atravessar a ponte pedonal das esculturas de acrobatas suspensas."]],
+["Travessia","Praça dos Heróis do Gueto","gue",["Do outro lado, seguir pela rua Nadwiślańska e virar à esquerda na rua Krakusa (5 minutos).","Memorial das 70 cadeiras vazias de bronze e Farmácia Águia (Apteka pod Orłem) numa esquina da praça."]],
+["15h00–17h00","Fábrica de Oskar Schindler","sch",["Seguir pelas ruas Kącik e Lipowa, passando por baixo da linha de comboio (10 minutos), até Lipowa 4.","Importante: chegar 15 minutos antes da hora marcada no bilhete.","Bilhetes já comprados (50 € para os dois)."]],
+["17h30–19h30","Fim de tarde em Kazimierz","van",["Pausa num café histórico, como o Singer ou a pastelaria Ciastkarnia Vanilla (Brzozowa 13), ótima para bolos tradicionais polacos."]],
+["20h00","Jantar em Kazimierz","dor",["Sugestão 1: Kuchnia u Doroty (Augustiańska 4).","Sugestão 2: Restauracja Polska (Beera Meiselsa 22)."]]]],
+["Dia 4","Sexta, 11 dez","Excursão a Zakopane",[
+["08h00–19h00","Tour de dia inteiro a Zakopane","zak",["Excursão já reservada na GetYourGuide (60 € para os dois).","Teleférico e termas de Chocholów: pagos à parte, no próprio dia.","Confirmar no voucher o ponto e a hora de recolha em Cracóvia."]],
+["20h30","Jantar leve perto do alojamento","",["Algo rápido e reconfortante em Kazimierz ou na Piekarnia Mojego Taty (Beera Meiselsa 6, aberta até tarde)."]]],1],
+["Dia 5","Sábado, 12 dez","Universidade, compras e regresso",[
+["09h30–11h00","Collegium Maius e Bairro Universitário","col",["Edifício gótico mais antigo da Universidade Jaguelónica (Jagiellońska 15), onde estudou Nicolau Copérnico.","O pátio interior com arcadas tem entrada gratuita."]],
+["11h00–12h30","Última passagem pelo mercado e compras","rynek",["Voltar à Rynek Główny para as últimas lembranças de Natal.","Se estiver muito frio e houver 1 hora livre, visitar o Museu Subterrâneo da Praça Principal, mesmo por baixo da Sukiennice (18 °C constantes, bilhete 10,50 €)."]],
+["12h30–13h45","Almoço de despedida","",["Almoçar cedo no centro histórico."]],
+["14h00–14h30","Partida para o Aeroporto João Paulo II (KRK)","",["Voo de regresso às 16h40."]]]]
+];
+var TK=[["Colina de Wawel (Castelo, Apartamentos Reais ou Tesouro)","Dia 2","Bilhete a reservar"],["Basílica de Santa Maria","Dia 2","5 a 7 €"],["Sinagoga Remuh e cemitério","Dia 3","2,25 a 3,30 €"],["Sinagoga Tempel","Dia 3","2,5 a 3,5 €"],["Fábrica de Schindler","Dia 3","50 € para os dois (já comprado)"],["Tour a Zakopane (GetYourGuide)","Dia 4","60 € para os dois (já reservado)"],["Teleférico em Zakopane","Dia 4","A pagar no local"],["Termas de Chocholów","Dia 4","A pagar no local"],["Museu Subterrâneo da Rynek (opcional)","Dia 5","10,50 €"]];
+var TR=[["Aeroporto até Rondo Grunwaldzkie (autocarro 300)","Dia 1","9 zł por pessoa (bilhete de 90 min; 60 min: 8 zł)"],["Deslocações no centro, quase tudo a pé","Dias 1 a 5","0 zł (um bilhete de 20 min custa 4 zł se precisarem de elétrico ou autocarro)"],["Regresso ao aeroporto, se for de autocarro","Dia 5","9 zł por pessoa (bilhete de 90 min)"],["Tour a Zakopane","Dia 4","Já pago; confirmar no voucher se inclui o transporte"],["Estimativa para os dois (2 viagens ao aeroporto)","Dias 1 e 5","36 zł no total, cerca de 8,5 €"],["Alternativa: passe de 24 h, todas as zonas","—","25 zł por pessoa (Zona I: 20 zł, mas não cobre o aeroporto)"]];
+var BY=["No aeroporto: máquina de bilhetes no terminal, hall de chegadas (piso 0).","Nas paragens principais e em quase todos os autocarros e elétricos há máquinas, em polaco e inglês. Validar o bilhete em papel ao entrar.","Por telemóvel: apps como SkyCash (bilhetes MPK Kraków) ou jakdojade (rotas e horários).","Preços e pontos de venda oficiais em mpk.krakow.pl.","O aeroporto fica na Zona II: um bilhete só de Zona I não chega. Os bilhetes de 20, 30, 60 e 90 minutos valem em toda a aglomeração.","Os preços são os da tarifa de 2026. Alguns sites ainda mostram valores antigos (por exemplo 6 zł e 17 zł), por isso confirmar na máquina."];
+var MQ=function(q){return encodeURIComponent(q+", Polónia")};
+function E(s){return s}
+function mapSvg(d){
+ var W=640,H=460,pd=48,keys=[],i,st=d[3];
+ st.forEach(function(s){if(s[2]&&keys.indexOf(s[2])<0)keys.push(s[2])});
+ var la=keys.map(function(k){return P[k][1]}),lo=keys.map(function(k){return P[k][2]});
+ var cl=Math.cos(la[0]*Math.PI/180),a=Math.min.apply(0,la),b=Math.max.apply(0,la),c=Math.min.apply(0,lo),e=Math.max.apply(0,lo);
+ var dy=Math.max(b-a,.007),dx=Math.max((e-c)*cl,.007);
+ var S=Math.min((W-2*pd)/dx,(H-2*pd)/dy),ox=(W-dx*S)/2,oy=(H-dy*S)/2;
+ var cy=(a+b)/2,cx=(c+e)/2;
+ function X(lng){return W/2+(lng-cx)*cl*S}function Y(lat){return H/2-(lat-cy)*S}
+ function pl(arr){return arr.map(function(p){return X(p[1]).toFixed(1)+","+Y(p[0]).toFixed(1)}).join(" ")}
+ var o='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Mapa esquemático do dia"><defs><clipPath id="cp"><rect width="'+W+'" height="'+H+'"/></clipPath></defs><g clip-path="url(#cp)">';
+ if(!d[4]){
+  o+='<polygon points="'+pl(PLA)+'" fill="var(--grn)" fill-opacity=".55" stroke="#6c9a6c" stroke-dasharray="6 5" stroke-width="2"/>';
+  o+='<polyline points="'+pl(RIO)+'" fill="none" stroke="var(--river)" stroke-width="16" stroke-linecap="round"/>';
+  o+='<text x="'+X(19.9395)+'" y="'+(Y(50.0522)+4)+'" font-size="12" fill="var(--mut)" font-style="italic" transform="rotate(35 '+X(19.9395)+' '+Y(50.0522)+')">Vístula</text>';
+  o+='<text x="'+X(19.9348)+'" y="'+Y(50.0568)+'" font-size="11" fill="var(--mut)">Planty</text>';
+ }
+ var r=[];st.forEach(function(s){if(s[2]&&r[r.length-1]!==s[2])r.push(s[2])});
+ o+='<polyline points="'+pl(r.map(function(k){return[P[k][1],P[k][2]]}))+'" fill="none" stroke="var(--gold)" stroke-width="3.5" stroke-dasharray="9 6" stroke-linejoin="round"/>';
+ keys.forEach(function(k,n){var x=X(P[k][2]),y=Y(P[k][1]),right=x<W/2;
+  o+='<g class="pt" data-k="'+k+'" tabindex="0"><circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="12"/><text class="n" x="'+x.toFixed(1)+'" y="'+(y+4).toFixed(1)+'">'+(n+1)+'</text><text class="lab" x="'+(x+(right?18:-18)).toFixed(1)+'" y="'+(y+5).toFixed(1)+'" text-anchor="'+(right?"start":"end")+'">'+P[k][0]+'</text></g>';});
+ return{svg:o+'</g></svg>',keys:keys,route:r};
+}
+function dirUrl(r){
+ if(r.length<2)return"https://www.google.com/maps/search/?api=1&query="+MQ(P[r[0]][3]);
+ var u="https://www.google.com/maps/dir/?api=1&travelmode="+(r.indexOf("zak")>=0?"driving":"walking")+"&origin="+MQ(P[r[0]][3])+"&destination="+MQ(P[r[r.length-1]][3]);
+ var w=r.slice(1,-1).map(function(k){return MQ(P[k][3])});
+ return u+(w.length?"&waypoints="+w.join("%7C"):"");
+}
+function dayHtml(n){
+ var d=D[n],m=mapSvg(d),h='<section class="day"><div class="dhead"><h2>'+d[1]+'</h2><p>'+d[2]+' · <span id="pg">'+cnt(n)+'</span></p></div>';
+ h+='<div class="mapbox">'+m.svg+'<div class="bar"><a class="btn" target="_blank" rel="noopener" href="'+dirUrl(m.route)+'">Abrir rota no Google Maps</a><span>'+(d[4]?'Esquema: Cracóvia até Zakopane, cerca de 85 km em linha reta.':'Mapa esquemático: o traço dourado liga as paragens pela ordem do dia.')+'</span></div></div>';
+ h+='<div class="card">';
+ d[3].forEach(function(s,i){var k=s[2],num=k?m.keys.indexOf(k)+1:"";
+  h+='<div class="stop'+(ST[n+"-"+i]?" done":"")+'" tabindex="0" data-k="'+k+'"><div class="bd'+(k?"":" n")+'">'+(k?num:"·")+'</div><div><div class="tm">'+s[0]+'</div><h3>'+s[1]+'</h3><ul>'+s[3].map(function(t){return"<li>"+t+"</li>"}).join("")+'</ul>'+'<div class="ln">'+(k?'<a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query='+MQ(P[k][3])+'">Ver '+P[k][0]+' no Maps</a>':'')+'<label class="ck"><input type="checkbox" data-id="'+n+'-'+i+'"'+(ST[n+"-"+i]?" checked":"")+'> Feito</label></div>'+'</div></div>';});
+ return h+'</div></section>';
+}
+function sumHtml(){
+ var h='<div class="sum"><div class="grid">';
+ D.forEach(function(d,i){h+='<a class="card dc" href="#dia'+(i+1)+'"><b>'+d[1]+'</b><span>'+d[2]+' · '+cnt(i)+'</span></a>'});
+ h+='</div><div class="card"><h2>Bilhetes e custos</h2><div class="wrap pad"><table><tr><th>Atração</th><th>Dia</th><th>Preço</th></tr>'+TK.map(function(t){return"<tr><td>"+t[0]+"</td><td>"+t[1]+"</td><td>"+t[2]+"</td></tr>"}).join("")+'</table></div></div>';
+ h+='<div class="card"><h2>Transportes</h2><div class="wrap pad"><table><tr><th>Trajeto</th><th>Dia</th><th>Preço</th></tr>'+TR.map(function(t){return"<tr><td>"+t[0]+"</td><td>"+t[1]+"</td><td>"+t[2]+"</td></tr>"}).join("")+'</table></div></div>';
+ h+='<div class="card"><h2>Onde comprar bilhetes</h2><ul style="margin:0;padding:14px 14px 14px 34px">'+BY.map(function(t){return"<li>"+t+"</li>"}).join("")+'</ul></div>';
+ h+='<div class="card pad"><b>Voos</b><br>Chegada: terça 8 dez, às 13h00. Regresso: sábado 12 dez, às 16h40 (partir para o aeroporto às 14h00).</div></div>';
+ return h;
+}
+var ST={};try{ST=JSON.parse(localStorage.getItem("cracovia")||"{}")}catch(e){}
+function cnt(n){var t=D[n][3].length,c=0,i;for(i=0;i<t;i++)if(ST[n+"-"+i])c++;return c+" de "+t+" feitos"}
+var nav=document.getElementById("nav"),main=document.getElementById("main"),names=["Resumo"].concat(D.map(function(d){return d[0]}));
+names.forEach(function(t,i){var b=document.createElement("button");b.textContent=t;b.setAttribute("role","tab");b.onclick=function(){location.hash=i?"dia"+i:"resumo"};nav.appendChild(b)});
+function sel(k){document.querySelectorAll(".pt,.stop").forEach(function(e){e.classList.toggle("on",!!k&&e.dataset.k===k)})}
+function route(){
+ var m=/^#dia(\d)$/.exec(location.hash),n=m?+m[1]:0,t=new Date();if(!location.hash&&t.getFullYear()===2026&&t.getMonth()===11&&t.getDate()>=8&&t.getDate()<=12)n=t.getDate()-7;if(n>D.length)n=0;
+ main.innerHTML=n?dayHtml(n-1):sumHtml();
+ Array.prototype.forEach.call(nav.children,function(b,i){b.setAttribute("aria-selected",i===n)});
+ nav.children[n].scrollIntoView({inline:"center",block:"nearest"});
+ document.querySelectorAll(".pt,.stop").forEach(function(e){if(!e.dataset.k)return;
+  e.addEventListener("click",function(){sel(e.dataset.k)});
+  e.addEventListener("keydown",function(ev){if(ev.key==="Enter")sel(e.dataset.k)})});
+ document.querySelectorAll("input[data-id]").forEach(function(c){c.addEventListener("click",function(ev){ev.stopPropagation()});c.addEventListener("change",function(){var id=c.dataset.id;if(c.checked)ST[id]=1;else delete ST[id];try{localStorage.setItem("cracovia",JSON.stringify(ST))}catch(e){}c.closest(".stop").classList.toggle("done",c.checked);var g=document.getElementById("pg");if(g)g.textContent=cnt(n-1)})});
+ window.scrollTo(0,0);
+}
+window.addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>
